@@ -29,7 +29,7 @@ jobs:
       - name: 🧾 Checkout repository
         uses: actions/checkout@v4
         with:
-          token: ${{ secrets.GIT_PAT }}
+          token: ${{ secrets.GIT_TOKEN }}
 
       # -------------------------
       # AWS Credentials
